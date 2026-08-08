@@ -114,3 +114,4 @@ The `docs/TechMarket-Development-Reflection-Update.pdf` file contains ready-to-u
 
 Demo Card is suitable only for coursework and UI testing. A production shop must use a PCI-compliant hosted payment provider such as Stripe Checkout or PayPal Checkout. It must never process raw card details in this Express application.
 # ecommerce
+# ecommerce
