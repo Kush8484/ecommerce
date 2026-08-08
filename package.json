@@ -1,0 +1,16 @@
+{
+  "private": true,
+  "scripts": {
+    "install:all": "npm install --prefix ecommerce-backend && npm install --prefix ecommerce-frontend",
+    "dev:backend": "npm run dev --prefix ecommerce-backend",
+    "dev:frontend": "npm run dev --prefix ecommerce-frontend",
+    "test": "npm test --prefix ecommerce-backend && npm test --prefix ecommerce-frontend",
+    "build": "npm run build --prefix ecommerce-frontend",
+    "verify": "npm test && npm run lint --prefix ecommerce-frontend && npm run build"
+  },
+  "dependencies": {
+    "bcryptjs": "^3.0.3",
+    "jsonwebtoken": "^9.0.3",
+    "lucide-react": "^0.577.0"
+  }
+}
