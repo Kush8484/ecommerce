@@ -63,7 +63,8 @@ const LoginPage = () => {
                         </div>
 
                         <div className="bg-blue-50 p-3 rounded-lg text-xs text-blue-700">
-                            <strong>Admin:</strong> admin@techmarket.com / admin123
+                           <p> <strong>Admin:</strong> admin@techmarket.com / Admin123!</p>
+                            <p><strong>Demo User:</strong> demo@techmarket.com / Demo123!</p>
                         </div>
 
                         <button type="submit" disabled={loading}
